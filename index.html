@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Case Study — ATDA | Strategic Communications, Video-first & Organic Influence</title>
+  <meta name="description" content="ATDA (Assises de la Transformation Digitale en Afrique) — video-first, 100% organic communications strategy with LinkedIn publishing, influence marketing, and PR plan executed with media relations managers (attaché de presse).">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0f1a; --card:#0f1526cc; --muted:#a6b1d0; --text:#eef1ff; --accent:#67e8f9;
+      --accent-2:#7c3aed; --line:#1b2440; --badge:#111a33; --glass:rgba(15,21,38,.6);
+      --shadow:0 10px 30px rgba(0,0,0,.35); --radius:22px; --radius-sm:14px;
+      --green:#22c55e; --amber:#f59e0b;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;background:
+      radial-gradient(1200px 800px at 10% -10%, #1a2150 0%, transparent 60%),
+      radial-gradient(1000px 700px at 100% 0%, #11253f 0%, transparent 55%),
+      var(--bg);
+      color:var(--text); font-family:Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; line-height:1.55}
+    a{color:var(--text); text-decoration:none}
+    .container{max-width:1180px; margin:0 auto; padding:0 20px}
+    .nav{position:sticky; top:0; z-index:50; backdrop-filter:saturate(160%) blur(10px);
+      background:linear-gradient(to bottom, rgba(11,15,26,.85), rgba(11,15,26,.35)); border-bottom:1px solid var(--line)}
+    .nav-inner{display:flex; align-items:center; justify-content:space-between; height:64px}
+    .brand{display:flex; align-items:center; gap:10px; font-weight:800; letter-spacing:.2px}
+    .brand-badge{width:36px; height:36px; border-radius:12px; background:linear-gradient(135deg, var(--accent), var(--accent-2)); box-shadow:0 8px 24px rgba(124,58,237,.35)}
+    .nav-links{display:flex; gap:18px}
+    .nav-links a{opacity:.85; font-weight:600}
+    .btn{display:inline-flex; align-items:center; gap:10px; padding:12px 18px; background:linear-gradient(135deg, var(--accent-2), #4f46e5); border-radius:14px; font-weight:700; box-shadow:0 12px 30px rgba(79,70,229,.28)}
+    .btn-outline{background:transparent; border:1px solid #2b3566; box-shadow:none}
+    .hero{position:relative; padding:80px 0 40px; overflow:hidden}
+    .hero-grid{display:grid; grid-template-columns:1.2fr .9fr; gap:28px}
+    .chip{display:inline-flex; align-items:center; gap:8px; padding:8px 12px; border-radius:999px; background:linear-gradient(to right, #101633, #0c132a); border:1px solid #1f294e; color:var(--muted); font-size:12px}
+    .chip .dot{width:8px; height:8px; border-radius:999px; background:linear-gradient(135deg, var(--accent), #22d3ee)}
+    .h1{font-size:38px; line-height:1.1; margin:14px 0 12px; letter-spacing:.1px}
+    .lead{color:var(--muted); font-size:16px; max-width:58ch}
+    .hero-card{background:linear-gradient(180deg, rgba(103,232,249,.08), rgba(124,58,237,.06)); border:1px solid #20305f; border-radius:var(--radius); padding:16px; box-shadow:var(--shadow)}
+    .banner{aspect-ratio:16/9; border-radius:16px; background:#0e1733; border:1px dashed #2a3a6a; display:grid; place-items:center; color:#87a0ff}
+    .section{padding:60px 0}
+    .grid-2{display:grid; grid-template-columns:1fr 1fr; gap:22px}
+    .grid-3{display:grid; grid-template-columns:repeat(3,1fr); gap:22px}
+    .grid-4{display:grid; grid-template-columns:repeat(4,1fr); gap:22px}
+    @media (max-width:980px){ .hero-grid, .grid-2, .grid-3, .grid-4{grid-template-columns:1fr} .h1{font-size:30px}}
+    .card{background:var(--glass); border:1px solid #1d274d; border-radius:var(--radius); padding:24px; box-shadow:var(--shadow)}
+    .kpis{display:grid; grid-template-columns:repeat(4,1fr); gap:16px}
+    @media (max-width:980px){ .kpis{grid-template-columns:repeat(2,1fr)}}
+    .kpi{background:linear-gradient(180deg, #0d1736, #0b122b); border:1px solid #1f2a52; border-radius:18px; padding:18px}
+    .kpi b{font-size:22px; display:block}
+    .badge{display:inline-flex; align-items:center; gap:8px; font-size:12px; background:var(--badge); padding:6px 10px; border-radius:999px; border:1px solid #1f2a52; color:#b9c5ee}
+    .pill{display:inline-flex; gap:8px; align-items:center; padding:10px 14px; border-radius:999px; border:1px solid #2b3566; background:#0d1533}
+    .list{display:grid; gap:10px; color:var(--muted)}
+    .list li{list-style:none; background:rgba(255,255,255,.02); border:1px solid #1f2a52; padding:12px 14px; border-radius:12px}
+    .subtitle{font-weight:800; letter-spacing:.3px; margin:0 0 8px}
+    .muted{color:var(--muted)}
+    .two-col{display:grid; grid-template-columns:1fr 1fr; gap:18px}
+    @media (max-width:980px){ .two-col{grid-template-columns:1fr}}
+    .placeholder{background:#0e1733; border:1px dashed #2a3a6a; border-radius:16px; min-height:220px; display:grid; place-items:center; color:#7ea2ff; text-align:center; padding:12px}
+    .row{display:flex; gap:10px; flex-wrap:wrap}
+    .logos{display:grid; grid-template-columns:repeat(6,1fr); gap:12px}
+    @media (max-width:980px){ .logos{grid-template-columns:repeat(3,1fr)}}
+    .logo{background:#0d1533; border:1px solid #233165; border-radius:14px; height:58px; display:grid; place-items:center; color:#7ea2ff}
+    .quote{background:linear-gradient(180deg, rgba(124,58,237,.08), rgba(103,232,249,.06)); border:1px solid #2a3a6a; border-radius:18px; padding:20px}
+    .footer{padding:40px 0 70px; border-top:1px solid #1e2644; color:#93a0cc}
+    .fade-in{animation:fade .8s ease both; transform:translateY(8px); opacity:0}
+    @keyframes fade{to{transform:none;opacity:1}}
+    .scroll{scroll-margin-top:90px}
+    .tag-success{color:#22c55e}
+  </style>
+</head>
+<body>
+  <!-- Nav -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="brand">
+        <div class="brand-badge" aria-hidden="true"></div>
+        <span>Strategic Comms — Case Study</span>
+      </div>
+      <nav class="nav-links" aria-label="Sections">
+        <a href="#brief">Brief</a>
+        <a href="#strategy">Strategy</a>
+        <a href="#results">Results</a>
+        <a href="#role">My Role</a>
+        <a class="btn btn-outline" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="fade-in" style="animation-delay:.05s">
+        <div class="chip"><span class="dot"></span> ATDA — Assises de la Transformation Digitale en Afrique</div>
+        <h1 class="h1">Video-First, 100% Organic <span style="background:linear-gradient(135deg, var(--accent), #a78bfa); -webkit-background-clip:text; background-clip:text; color:transparent">Communications Strategy</span> for a Pan-African Summit</h1>
+        <p class="lead">
+          A multi-part stakeholder narrative launched <b>before Day-0</b>, built on a documentary backbone and a series of social video capsules. Distribution was <b>LinkedIn-first & 100% organic</b>, amplified by <b>influence marketing</b> with standout decision-makers from Morocco’s digital ecosystem, and supported by a PR action plan executed with <b>media relations managers (attaché de presse)</b>.
+        </p>
+        <div class="row" style="margin-top:16px">
+          <span class="pill">Theme: Africa’s Digital Transformation</span>
+          <span class="pill">Audience: Policy, CIOs, Founders, Investors</span>
+          <a href="#results" class="btn">See Results</a>
+        </div>
+      </div>
+      <div class="hero-card fade-in" style="animation-delay:.15s">
+        <div class="banner">Hero banner — Replace with documentary trailer thumbnail (16:9)</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brief & Objectives -->
+  <section id="brief" class="section scroll">
+    <div class="container grid-2">
+      <div class="card fade-in">
+        <h3 class="subtitle">Brief & Context</h3>
+        <p class="muted">
+          For the 10<sup>th</sup> edition of ATDA (hosted in Africa for the first time), we designed a communications engine that <b>warms up the market</b> and <b>builds relevance weeks ahead of the summit</b>:
+        </p>
+        <ul class="list" style="margin-top:12px">
+          <li>Anchor the narrative in <b>real leaders & real problems</b> (policy, data, inclusion, competitiveness).</li>
+          <li>Make it <b>watchable</b> (documentary + short capsules) and <b>shareable</b> (native LinkedIn).</li>
+          <li>Give each stakeholder a <b>clear storyline</b> to carry in media and socials.</li>
+        </ul>
+      </div>
+      <div class="card fade-in" style="animation-delay:.08s">
+        <h3 class="subtitle">Target Outcomes</h3>
+        <div class="kpis" style="margin-top:6px">
+          <div class="kpi"><b>High Recall</b><span class="muted">Memorable pre-event narrative</span></div>
+          <div class="kpi"><b>Influence</b><span class="muted">Leaders amplify organically</span></div>
+          <div class="kpi"><b>Owned Reach</b><span class="muted">LinkedIn as primary driver</span></div>
+          <div class="kpi"><b>Media Fit</b><span class="muted">PR angles per stakeholder</span></div>
+        </div>
+        <div class="row" style="margin-top:12px">
+          <span class="badge">100% Organic</span>
+          <span class="badge">Video-First</span>
+          <span class="badge">LinkedIn-Native</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Idea & Positioning -->
+  <section class="section">
+    <div class="container">
+      <div class="grid-2">
+        <div class="card fade-in">
+          <h3 class="subtitle">Idea & Positioning</h3>
+          <p class="muted">
+            “From policy vision to lived outcomes.”  
+            We set up a <b>two-speed storytelling</b> system: a long-form documentary to frame the big picture, and a fast, snackable layer of <b>capsules & interviews</b> to seed engagement across LinkedIn and into the press room.
+          </p>
+          <ul class="list" style="margin-top:12px">
+            <li><b>One backbone:</b> the documentary narrative (anthemic, human, pan-African).</li>
+            <li><b>Many handles:</b> capsules, quotes, carousels, interview snippets.</li>
+            <li><b>Single source of truth:</b> PR angles mapped to each stakeholder.</li>
+          </ul>
+        </div>
+        <div class="two-col fade-in" style="animation-delay:.05s">
+          <div class="placeholder">Image placeholder — Influencers & policy leaders</div>
+          <div class="placeholder">Image placeholder — On-set / filming still</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Video System -->
+  <section class="section">
+    <div class="container grid-2">
+      <div class="card fade-in">
+        <h3 class="subtitle">Pillar 1 — “Horizon Digital” (Documentary)</h3>
+        <p class="muted">A short documentary following the mobilization journey: from stakeholder outreach to venue walkthroughs, meetings with partners, and messages from African decision-makers.</p>
+        <ul class="list">
+          <li>Purpose: <b>set the tone & legitimacy</b> for the summit.</li>
+          <li>Use: trailer → hero asset; cuts → PR & LinkedIn edits.</li>
+          <li>Format: 6–10 min. Export in 16:9 + 1:1 for socials.</li>
+        </ul>
+        <div class="placeholder">Embed Trailer — Replace with video iframe or thumbnail</div>
+      </div>
+      <div class="card fade-in" style="animation-delay:.06s">
+        <h3 class="subtitle">Pillar 2 — “Dreams of Africa” (Interview Series)</h3>
+        <p class="muted">A series of short testimonies from standout digital leaders in Morocco & Africa — their “north star” for the continent’s digital future.</p>
+        <ul class="list">
+          <li>Purpose: <b>social proof & organic reach</b> through leaders’ own networks.</li>
+          <li>Use: LinkedIn-native posts with subtitles & hooks.</li>
+          <li>Format: 60–180s; CTA to register / follow the summit.</li>
+        </ul>
+        <div class="two-col" style="margin-top:10px">
+          <div class="placeholder">Capsule #1 — Replace with video</div>
+          <div class="placeholder">Capsule #2 — Replace with video</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Distribution & Influence -->
+  <section class="section">
+    <div class="container grid-2">
+      <div class="card fade-in">
+        <h3 class="subtitle">Distribution — LinkedIn-First (100% Organic)</h3>
+        <ul class="list">
+          <li>Native uploads (auto-play, subtitles, first-line hooks).</li>
+          <li>Carousel recaps (quotes, stats, “what to expect”).</li>
+          <li>Publishing calendar: leaders & partners staggered over 2–3 weeks.</li>
+          <li>UTM tracking for site / registration pages.</li>
+        </ul>
+        <div class="two-col" style="margin-top:12px">
+          <div class="placeholder">LinkedIn carousel — Replace with images</div>
+          <div class="placeholder">LinkedIn video post — Replace with link</div>
+        </div>
+      </div>
+      <div class="card fade-in" style="animation-delay:.06s">
+        <h3 class="subtitle">Influence Marketing — Decision-Makers</h3>
+        <ul class="list">
+          <li>Select visible operators in Morocco’s digital ecosystem (public, telco, fintech, venture, civic tech).</li>
+          <li>Give each a <b>distinct angle</b> tied to their mandate (data, inclusion, infra, policy).</li>
+          <li>Provide ready-to-post copy, thumbnails, and CTA assets.</li>
+          <li>Track reposts, mentions, and referral traffic.</li>
+        </ul>
+        <div class="placeholder">Influencer grid — Replace with avatars & roles</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PR Plan -->
+  <section id="strategy" class="section scroll">
+    <div class="container card fade-in">
+      <div class="row" style="justify-content:space-between; align-items:center">
+        <h3 class="subtitle">PR Plan — Angles by Stakeholder</h3>
+        <span class="badge">Executed with media relations managers (attaché de presse)</span>
+      </div>
+      <div class="grid-3" style="margin-top:12px">
+        <div>
+          <h4 class="subtitle">Founder / Organizers</h4>
+          <ul class="list">
+            <li>“10 years of ATDA: why Africa, why now.”</li>
+            <li>“Regulatory clarity as a growth lever.”</li>
+            <li>“From talk to action: partnerships that ship.”</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="subtitle">Institutional Partners</h4>
+          <ul class="list">
+            <li>“Skills & research powering digital sovereignty.”</li>
+            <li>“Infrastructure for scale: cloud, data, payments.”</li>
+            <li>“Inclusion by design.”</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="subtitle">Corporate / Innovators</h4>
+          <ul class="list">
+            <li>“From POCs to markets: adoption stories.”</li>
+            <li>“Security, service, and uptime as trust signals.”</li>
+            <li>“Africa as a product market, not a pilot zone.”</li>
+          </ul>
+        </div>
+      </div>
+      <div class="two-col" style="margin-top:14px">
+        <div class="placeholder">Press kit — Replace with link (PDF)</div>
+        <div class="placeholder">Clippings — Replace with grid of articles</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Metrics -->
+  <section id="results" class="section scroll">
+    <div class="container grid-3">
+      <div class="card fade-in">
+        <h4 class="subtitle">LinkedIn KPIs (Organic)</h4>
+        <div class="kpis" style="margin-top:8px">
+          <div class="kpi"><b>High Reach</b><span class="muted">Trailer + capsules</span></div>
+          <div class="kpi"><b>Strong Engagement</b><span class="muted">Comments & reposts</span></div>
+          <div class="kpi"><b>Community Growth</b><span class="muted">Leaders’ networks</span></div>
+          <div class="kpi"><b>Referral Traffic</b><span class="muted">To agenda / register</span></div>
+        </div>
+      </div>
+      <div class="card fade-in" style="animation-delay:.06s">
+        <h4 class="subtitle">PR Impact</h4>
+        <div class="kpis" style="margin-top:8px">
+          <div class="kpi"><b>Tier-1</b><span class="muted">National & pan-African</span></div>
+          <div class="kpi"><b>Talking Points</b><span class="muted">Aligned per stakeholder</span></div>
+          <div class="kpi"><b>Message Pull-Through</b><span class="muted">Consistent headlines</span></div>
+          <div class="kpi"><b>Press Room</b><span class="muted">Assets ready-to-use</span></div>
+        </div>
+      </div>
+      <div class="card fade-in" style="animation-delay:.1s">
+        <h4 class="subtitle">Event Outcomes</h4>
+        <div class="kpis" style="margin-top:8px">
+          <div class="kpi"><b>Awareness</b><span class="muted">Warm demand pre-event</span></div>
+          <div class="kpi"><b>Stakeholder Fit</b><span class="muted">Better session targeting</span></div>
+          <div class="kpi"><b>Lead-in</b><span class="muted">Introductions accelerated</span></div>
+          <div class="kpi"><b>Continuity</b><span class="muted">Post-event reuse of assets</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section">
+    <div class="container grid-3">
+      <div class="quote fade-in">
+        <b>“A cohesive narrative that made stakeholders show up ready.”</b>
+        <p class="muted">— Organizer</p>
+      </div>
+      <div class="quote fade-in" style="animation-delay:.06s">
+        <b>“The documentary gave us a reason to share and keep the talk alive.”</b>
+        <p class="muted">— Policy Leader</p>
+      </div>
+      <div class="quote fade-in" style="animation-delay:.1s">
+        <b>“Media angles were clear, timely, and easy to run with.”</b>
+        <p class="muted">— Media Relations Manager</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Partners -->
+  <section class="section">
+    <div class="container card fade-in">
+      <div class="row" style="justify-content:space-between; align-items:center">
+        <h3 class="subtitle">Partners & Ecosystem</h3>
+        <span class="badge">Selection</span>
+      </div>
+      <div class="logos" style="margin-top:12px">
+        <div class="logo">University</div>
+        <div class="logo">Gov / Agency</div>
+        <div class="logo">Telco</div>
+        <div class="logo">Fintech</div>
+        <div class="logo">VC</div>
+        <div class="logo">Media</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- My Role -->
+  <section id="role" class="section scroll">
+    <div class="container grid-2">
+      <div class="card fade-in">
+        <h3 class="subtitle">My Role</h3>
+        <ul class="list">
+          <li><b>Message Architecture</b> — summit storyline, hooks, visual copy.</li>
+          <li><b>Video Direction</b> — “Horizon Digital” + “Dreams of Africa”.</li>
+          <li><b>Editorial System</b> — capsule scripts, interview prompts, carousels.</li>
+          <li><b>Distribution & Ops</b> — LinkedIn scheduling, UTM, analytics.</li>
+        </ul>
+      </div>
+      <div class="card fade-in" style="animation-delay:.06s">
+        <h3 class="subtitle">PR Collaboration</h3>
+        <p class="muted">
+          PR action plan <b>executed with media relations managers (attaché de presse)</b>:
+        </p>
+        <ul class="list">
+          <li>Angles & talking points per stakeholder.</li>
+          <li>Press kit (bios, abstracts, stills, quotes).</li>
+          <li>Press room workflow & on-site run-down.</li>
+        </ul>
+        <div class="row" style="margin-top:12px">
+          <a class="btn btn-outline" href="#contact">Request press & social assets</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="section">
+    <div class="container">
+      <div class="grid-3">
+        <div class="placeholder">Gallery — Replace with photo (16:9)</div>
+        <div class="placeholder">Gallery — Replace with photo (4:3)</div>
+        <div class="placeholder">Gallery — Replace with photo (1:1)</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" class="section">
+    <div class="container card fade-in" style="text-align:center">
+      <h3 class="subtitle">Want a similar, video-first launch engine?</h3>
+      <p class="muted">I design <b>results-driven communications</b> for complex B2B and public-sector adjacencies — from message architecture to media orchestration.</p>
+      <div class="row" style="justify-content:center; margin-top:14px">
+        <a class="btn" href="https://calendly.com/" target="_blank" rel="noopener">Book a 20-min call</a>
+        <a class="btn btn-outline" href="#" target="_blank" rel="noopener">See more case studies</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container two-col">
+      <div>© <span id="year"></span> Strategic Communications — Portfolio</div>
+      <div style="text-align:right">Design: premium, minimal, dark-mode first</div>
+    </div>
+  </footer>
+
+  <script>
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // Respect reduced motion
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      for (const el of document.querySelectorAll('.fade-in')) el.style.animation = 'none';
+    }
+  </script>
+</body>
+</html>
